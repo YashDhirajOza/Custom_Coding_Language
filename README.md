@@ -1,3 +1,5 @@
+# A tiny programming language in Python with Lark
+
 <p align="center"><img src="docs/banner.svg" alt="A tiny programming language: seven statements, one grammar" width="100%"></p>
 
 Every programming language starts as somebody saying "how hard can it be?"
@@ -78,4 +80,4 @@ Good first changes, easiest first:
 2. Allow decimals such as `3.5`.
 3. Add `if`, and find out why everyone says that is where it gets interesting.
 
-Apache 2.0 licensed. Made by [Yash Oza](https://github.com/YashDhirajOza).
+Apache 2.0 licensed. Made by [Yash Oza](https://yash-oza.vercel.app). [Project page](https://yash-oza.vercel.app/projects/custom-language/).
