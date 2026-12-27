@@ -1,6 +1,6 @@
 # A tiny programming language in Python with Lark
 
-<p align="center"><img src="docs/banner.svg" alt="A tiny programming language: seven statements, one grammar" width="100%"></p>
+<p align="center"><img src="docs/demo.webp" alt="Code typed into the editor and run, with the syntax tree and the answer appearing beside it" width="100%"></p>
 
 Every programming language starts as somebody saying "how hard can it be?"
 
